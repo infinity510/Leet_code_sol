@@ -51,7 +51,7 @@ The following line contains ‘n’ integers, denoting the array ‘a’.
 - **Runtime:** `0 ms`
 - **Memory:** `N/A`
 - **Test Cases:** `11 / 11 Passed`
-- **Submission Date:** Sat, 26 Dec 2026 20:28:22 GMT
+- **Submission Date:** Sat, 26 Dec 2026 20:38:57 GMT
 
 ---
 *Auto-synced with [LeetGitSyncPro](https://synccode-pro.pages.dev/)*
